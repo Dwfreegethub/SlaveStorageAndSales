@@ -2,8 +2,9 @@
 
 Newest first.
 
-## 30 December 2026 (v1.37.2)
+## 30 December 2026 (v1.38.0)
 
+- **We have our own pages:** [how everything works](https://github.com/Dwfreegethub/SlaveStorageAndSales/wiki), and this list. The bot links to them when it starts, in the welcome and in `/bot help`.
 - **`/bot settings` is a numbered list.** Type a number to change that line.
 - **Changed one line?** You only see that line again. Type `list` for everything.
 - **Something on your arms or neck that won't come off?** It stays on. She uses it, or chains you to the ceiling or the floor instead.
