@@ -2,8 +2,9 @@
 
 Newest first.
 
-## 30 December 2026 (v1.41.0)
+## 30 December 2026 (v1.42.0)
 
+- **New: medium mode,** between normal and Hardcore. Selling yourself? Type `medium` at the card. `/bot unsell` then takes 10 minutes, and `/bot stay` is for when you change your mind. `/bot safeword` still frees you at once.
 - **Mittens are back for everyone.** The Handler took them for a toy, so people who said no toys never got them.
 - **The Handler is getting ready for something new.** The last piece is in, but it isn't switched on yet.
 - **We have our own pages:** [how everything works](https://github.com/Dwfreegethub/SlaveStorageAndSales/wiki), and this list. The bot links to them when it starts, in the welcome and in `/bot help`.
