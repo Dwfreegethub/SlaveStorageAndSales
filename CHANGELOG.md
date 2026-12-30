@@ -2,8 +2,9 @@
 
 Newest first.
 
-## 30 December 2026 (v1.39.0)
+## 30 December 2026 (v1.40.0)
 
+- **Mittens are back for everyone.** The Handler took them for a toy, so people who said no toys never got them.
 - **The Handler is getting ready for something new.** It isn't switched on yet.
 - **We have our own pages:** [how everything works](https://github.com/Dwfreegethub/SlaveStorageAndSales/wiki), and this list. The bot links to them when it starts, in the welcome and in `/bot help`.
 - **`/bot settings` is a numbered list.** Type a number to change that line.
