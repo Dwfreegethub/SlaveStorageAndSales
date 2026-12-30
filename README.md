@@ -26,5 +26,6 @@ More about this: [Getting out](https://github.com/Dwfreegethub/SlaveStorageAndSa
 ## Read more
 
 - [Wiki](https://github.com/Dwfreegethub/SlaveStorageAndSales/wiki): how everything works
+- [What you can say](https://github.com/Dwfreegethub/SlaveStorageAndSales/wiki/What-you-can-say): the whole list
 - [What's new](CHANGELOG.md)
-- Found a bug, or have an idea? Type `/bot feedback` and your message in the room.
+- Found a bug, or have an idea? Say `Handler, I have an idea` or `Handler, I found a bug` in the room.

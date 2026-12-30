@@ -2,6 +2,12 @@
 
 Newest first.
 
+## 30 December 2026 (v1.49.0)
+
+- **The help is about what you can say.** `Handler, help` now shows a sentence for everything, with the command after it if you'd rather type.
+- **The wiki too,** with a new page that has the whole list: [What you can say](https://github.com/Dwfreegethub/SlaveStorageAndSales/wiki/What-you-can-say).
+- Getting out is still `/bot safeword` first: that works gagged or not.
+
 ## 30 December 2026 (v1.48.0)
 
 - **Not sure what to say?** `Handler, I have a question` gets you a menu of what she can do. Whisper her a number.
