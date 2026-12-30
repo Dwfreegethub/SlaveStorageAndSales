@@ -2,8 +2,9 @@
 
 Newest first.
 
-## 30 December 2026 (v1.38.0)
+## 30 December 2026 (v1.39.0)
 
+- **The Handler is getting ready for something new.** It isn't switched on yet.
 - **We have our own pages:** [how everything works](https://github.com/Dwfreegethub/SlaveStorageAndSales/wiki), and this list. The bot links to them when it starts, in the welcome and in `/bot help`.
 - **`/bot settings` is a numbered list.** Type a number to change that line.
 - **Changed one line?** You only see that line again. Type `list` for everything.
