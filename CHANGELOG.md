@@ -2,6 +2,13 @@
 
 Newest first.
 
+## 30 December 2026 (v1.48.0)
+
+- **Not sure what to say?** `Handler, I have a question` gets you a menu of what she can do. Whisper her a number.
+- **`Handler, how does this work?`** gets you a short explanation, with topics to pick from. Ask it out loud without her name, and she answers too, once per visit.
+- **Nearly everything can be said now:** `Handler, gag Ivy`, `change my settings`, `take me off sale`, `I want my slave back`, `add an hour to Ivy`, `I found a bug`, `I want to report someone`.
+- **She didn't get it?** You can pick what it's about. She keeps what she didn't understand, without names, so we can teach her.
+
 ## 30 December 2026 (v1.47.0)
 
 - **Alerts and orders: she checks that her beeps can reach you.** Not friends with the bot yet? She tells you how, waits 5 minutes, and goes on by herself once you've done it.
