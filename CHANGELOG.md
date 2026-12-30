@@ -2,6 +2,11 @@
 
 Newest first.
 
+## 30 December 2026 (v1.50.0)
+
+- **Greetings and messages say what you can say.** Come in, and the Handler tells you `Handler, I want to be sold` instead of a command. The same for walks, sales, alerts, orders and commitments.
+- Commands still work, and getting out is still `/bot safeword`.
+
 ## 30 December 2026 (v1.49.0)
 
 - **The help is about what you can say.** `Handler, help` now shows a sentence for everything, with the command after it if you'd rather type.
