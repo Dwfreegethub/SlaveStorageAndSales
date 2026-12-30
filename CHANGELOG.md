@@ -2,6 +2,17 @@
 
 Newest first.
 
+## 30 December 2026 (v1.46.0)
+
+- **Want to buy someone who isn't here?** Say `Handler, tell me when Ivy is for sale`, or type `/bot alert` and their name or member number. You get a beep once they're for sale. Coming? Beep `yes` back, and they're sold to you and held for 15 minutes.
+- **Don't want alerts about you?** `/bot alert off`. Whoever you've blocked in Bondage Club never gets one.
+- **Owners can leave orders for a slave who's away.** Say `Handler, I want to leave orders for my slave`, or type `/bot orders` and their name or member number.
+  - For their next visit: they're told, and secured a minute later, unless they say no.
+  - Or for the next time they sell themselves: your terms, and they can only add limits.
+  - `/bot safeword` works as always, and Hardcore can't be ordered.
+- **Beeps only reach you if you've added the bot as a friend.**
+- **The Handler remembers who's been here,** for 60 days: only your name and your owner. That's how she knows who you mean when someone's away.
+
 ## 30 December 2026 (v1.43.0)
 
 - **Answered her out loud instead of in a whisper?** That counts too now, if it's clearly an answer: `30`, `yes`, `ok`, `3 no`. A yes to a commitment, or to going past your limits, still has to be whispered.
