@@ -2,6 +2,12 @@
 
 Newest first.
 
+## 30 December 2026 (v1.47.0)
+
+- **Alerts and orders: she checks that her beeps can reach you.** Not friends with the bot yet? She tells you how, waits 5 minutes, and goes on by herself once you've done it.
+- **Offline when someone you're after goes up for sale?** You hear it once you're online, if they're still for sale.
+- **Owners:** how your orders went is kept for you until you're online, for up to a week.
+
 ## 30 December 2026 (v1.46.0)
 
 - **Want to buy someone who isn't here?** Say `Handler, tell me when Ivy is for sale`, or type `/bot alert` and their name or member number. You get a beep once they're for sale. Coming? Beep `yes` back, and they're sold to you and held for 15 minutes.
