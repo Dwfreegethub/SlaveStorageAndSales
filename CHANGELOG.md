@@ -2,8 +2,9 @@
 
 Newest first.
 
-## 30 December 2026 (v1.42.0)
+## 30 December 2026 (v1.43.0)
 
+- **Answered her out loud instead of in a whisper?** That counts too now, if it's clearly an answer: `30`, `yes`, `ok`, `3 no`. A yes to a commitment, or to going past your limits, still has to be whispered.
 - **New: medium mode,** between normal and Hardcore. Selling yourself? Type `medium` at the card. `/bot unsell` then takes 10 minutes, and `/bot stay` is for when you change your mind. `/bot safeword` still frees you at once.
 - **Mittens are back for everyone.** The Handler took them for a toy, so people who said no toys never got them.
 - **The Handler is getting ready for something new.** The last piece is in, but it isn't switched on yet.
