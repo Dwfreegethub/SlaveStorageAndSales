@@ -2,6 +2,10 @@
 
 Newest first.
 
+## 30 December 2026 (v1.59.4)
+
+- **Ask how much time someone else has left:** `Handler, how much time does Ivy have left?` The Handler told you your own time before.
+
 ## 30 December 2026 (v1.59.3)
 
 - **The one bar prison with shackles looks right now.** It no longer holds the legs fully together, because the bars between the cuffs disappeared then.
