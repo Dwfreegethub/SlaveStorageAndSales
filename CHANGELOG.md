@@ -2,6 +2,11 @@
 
 Newest first.
 
+## 30 December 2026 (v1.56.0)
+
+- **What the Handler puts on you is one matching set now.** Leather is black with dark red, latex is all black, the dungeon look is steel. Rope and high-tech keep their own colours.
+- **Ankle and leg cuffs match the wrist cuffs.** The cuffs you get when you're put on display are black with dark red too.
+
 ## 30 December 2026 (v1.55.1)
 
 - **Your clothes come back as loose as they were.** The Handler used to put them back on as tight as her bondage. The name of a crafted piece comes back too.
