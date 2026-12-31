@@ -2,6 +2,14 @@
 
 Newest first.
 
+## 31 December 2026 (v1.63.0)
+
+- **Pick your theme:** `Handler, put me in latex`, or in the stocks, or make me a pony. You choose if you want it all at once or piece by piece. `Handler, what themes are there?` lists them.
+- **Visitors can pick one for someone on display:** `Handler, put Ivy in latex`. Only what Ivy's limits and themes allow, and one change per 10 minutes.
+- **New setting, max clothing:** fully dressed (as it was), underwear, or naked. The rest comes off as soon as you're secured, and goes back on when you're done. If being undressed is off limits for you, you won't see it.
+- **The Handler has ideas:** back again, and happy with last time's settings? The Handler suggests one thing you don't use yet. You can say no, just this time, or keep it on. Never something that's off limits, and after a no it isn't brought up again for two weeks.
+- Parking someone else? You get the ideas too, and they still agree wherever they do now.
+
 ## 31 December 2026 (v1.60.0)
 
 - **Second thoughts about a commitment?** Leave the room in the first 10 minutes, through the maids or with your Bondage Club safeword, and it's called off. Logging off doesn't end it.
