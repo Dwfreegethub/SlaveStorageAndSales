@@ -2,6 +2,10 @@
 
 Newest first.
 
+## 30 December 2026 (v1.54.0)
+
+- **Dominant visitors get a different hello.** The Handler offers them someone who's for sale, instead of a spot on display. Tied up, bringing your own slave, or been on display before? Then it's as it was. A visitor's idea, thank you!
+
 ## 30 December 2026 (v1.53.1)
 
 - **`Handler, I want to inspect Ivy` now works the same as examining:** their details first, then what you want to see. Only want the details? `Handler, tell me about Ivy`.
