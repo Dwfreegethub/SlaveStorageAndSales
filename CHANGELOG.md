@@ -2,6 +2,10 @@
 
 Newest first.
 
+## 30 December 2026 (v1.55.1)
+
+- **Your clothes come back as loose as they were.** The Handler used to put them back on as tight as her bondage. The name of a crafted piece comes back too.
+
 ## 30 December 2026 (v1.55.0)
 
 - **Easier to find.** When nobody has been here for 5 minutes, the bot opens the room again, so it's back at the top of the room list. At most once an hour.
