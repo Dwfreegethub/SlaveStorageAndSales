@@ -2,6 +2,11 @@
 
 Newest first.
 
+## 31 December 2026 (v1.60.0)
+
+- **Second thoughts about a commitment?** Leave the room in the first 10 minutes, through the maids or with your Bondage Club safeword, and it's called off. Logging off doesn't end it.
+- **The Handler knows more words for toys:** vibed, vibrated, buzz me, plugged, edge me and more.
+
 ## 30 December 2026 (v1.59.4)
 
 - **Ask how much time someone else has left:** `Handler, how much time does Ivy have left?` The Handler told you your own time before.
