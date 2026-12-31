@@ -2,6 +2,13 @@
 
 Newest first.
 
+## 30 December 2026 (v1.51.0)
+
+- **New: `Handler, I want to examine Ivy`.** She whispers you Ivy's details and asks what you want to see: everything, chest, between the legs, butt, or just a look. The clothes that are in the way come off; bondage stays on.
+- Say `Handler, I'm done` and she asks if the clothes go back on. After 5 minutes it's over anyway.
+- Undressing off limits? Then the clothes stay on.
+- **Being looked at, and had enough?** Whisper `stop`, or type `/bot stop` if you're gagged.
+
 ## 30 December 2026 (v1.50.0)
 
 - **Greetings and messages say what you can say.** Come in, and the Handler tells you `Handler, I want to be sold` instead of a command. The same for walks, sales, alerts, orders and commitments.
