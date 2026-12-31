@@ -2,6 +2,12 @@
 
 Newest first.
 
+## 30 December 2026 (v1.59.1)
+
+- **Six kinds of cuffs instead of one.** You get one at random when you go on display, and keep it for that stay. The ankle and leg cuffs match your wrists.
+- **New theme for the Handler: the one bar prison.** She picks one of the two in the game. Not if toys or genitals are off limits for you. Picked your themes before? Then you only get this one if you add it.
+- **What the Handler does shows up as an emote now.** What she says is still normal chat.
+
 ## 30 December 2026 (v1.58.0)
 
 - **New here, and neither very dominant nor very submissive? The Handler mostly tells you to look around first.** The spot on display is still yours if you'd rather have that.
