@@ -2,6 +2,11 @@
 
 Newest first.
 
+## 30 December 2026 (v1.59.3)
+
+- **The one bar prison with shackles looks right now.** It no longer holds the legs fully together, because the bars between the cuffs disappeared then.
+- For the people who run the room: `Handler, now me cross all` works in words too.
+
 ## 30 December 2026 (v1.59.1)
 
 - **Six kinds of cuffs instead of one.** You get one at random when you go on display, and keep it for that stay. The ankle and leg cuffs match your wrists.
