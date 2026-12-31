@@ -2,6 +2,10 @@
 
 Newest first.
 
+## 30 December 2026 (v1.55.0)
+
+- **Easier to find.** When nobody has been here for 5 minutes, the bot opens the room again, so it's back at the top of the room list. At most once an hour.
+
 ## 30 December 2026 (v1.54.0)
 
 - **Dominant visitors get a different hello.** The Handler offers them someone who's for sale, instead of a spot on display. Tied up, bringing your own slave, or been on display before? Then it's as it was. A visitor's idea, thank you!
