@@ -2,6 +2,10 @@
 
 Newest first.
 
+## 30 December 2026 (v1.53.1)
+
+- **`Handler, I want to inspect Ivy` now works the same as examining:** their details first, then what you want to see. Only want the details? `Handler, tell me about Ivy`.
+
 ## 30 December 2026 (v1.53.0)
 
 - **Done examining? The Handler asks if you like what you see:** buy them, take them for a walk, or leave them here. Only what they allow.
