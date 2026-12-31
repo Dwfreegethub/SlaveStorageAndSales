@@ -2,6 +2,10 @@
 
 Newest first.
 
+## 30 December 2026 (v1.58.0)
+
+- **New here, and neither very dominant nor very submissive? The Handler mostly tells you to look around first.** The spot on display is still yours if you'd rather have that.
+
 ## 30 December 2026 (v1.57.1)
 
 - **The Handler no longer picks someone and then does nothing.** That happened when they had everything on already. Now she plays with their toys, or comes over for a good look.
