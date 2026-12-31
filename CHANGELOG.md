@@ -2,6 +2,12 @@
 
 Newest first.
 
+## 30 December 2026 (v1.53.0)
+
+- **Done examining? The Handler asks if you like what you see:** buy them, take them for a walk, or leave them here. Only what they allow.
+- She has a few things to say while everything comes off, too.
+- **Coats and jackets come off as well** when she undresses someone, before anything else.
+
 ## 30 December 2026 (v1.52.0)
 
 - **Examining: bondage in the way comes off too,** like a chastity belt, a hood or a gag. It always goes back on afterwards, locked as before. You can ask to see the mouth now as well.
