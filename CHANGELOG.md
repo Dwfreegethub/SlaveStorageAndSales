@@ -2,6 +2,11 @@
 
 Newest first.
 
+## 30 December 2026 (v1.57.1)
+
+- **The Handler no longer picks someone and then does nothing.** That happened when they had everything on already. Now she plays with their toys, or comes over for a good look.
+- **A restart no longer leaves you half tied up.** If the bot goes off while letting you go, it does the rest when it's back: everything off, your clothes back on. Only if you're still here and it was less than half an hour ago. Otherwise it asks when you come back, as before.
+
 ## 30 December 2026 (v1.56.0)
 
 - **What the Handler puts on you is one matching set now.** Leather is black with dark red, latex is all black, the dungeon look is steel. Rope and high-tech keep their own colours.
