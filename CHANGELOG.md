@@ -2,6 +2,12 @@
 
 Newest first.
 
+## 30 December 2026 (v1.52.0)
+
+- **Examining: bondage in the way comes off too,** like a chastity belt, a hood or a gag. It always goes back on afterwards, locked as before. You can ask to see the mouth now as well.
+- Toys stay in. So does whatever holds their arms, furniture, what they had locked themselves, and other people's locks. The Handler tells you what stays on.
+- **Catsuits come off completely** when the Handler undresses someone. She used to leave the top half on.
+
 ## 30 December 2026 (v1.51.0)
 
 - **New: `Handler, I want to examine Ivy`.** She whispers you Ivy's details and asks what you want to see: everything, chest, between the legs, butt, or just a look. The clothes that are in the way come off; bondage stays on.
