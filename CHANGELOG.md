@@ -2,6 +2,12 @@
 
 Newest first.
 
+## 1 January 2027 (v1.69.0)
+
+- **Taking someone out? You get a beep if they come back without you.** That only worked for the first 15 minutes of a walk, and not for loans. Now it works for both, however long you were out.
+- A beep only reaches you if the bot is on your friend list. If it isn't, she tells you how to add it when you take someone out.
+- Walk ratings now also work when someone on loan comes back into the room.
+
 ## 31 December 2026 (v1.68.0)
 
 - **New: walk ratings.** After a walk the Handler asks the walker for a number from 1 to 5. From three ratings on, everyone can see it: "On walks: 4.5 out of 5 (6 ratings)".
