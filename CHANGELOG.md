@@ -2,6 +2,13 @@
 
 Newest first.
 
+## 1 January 2027 (v1.73.7)
+
+- **Back in the room, still in the Handler's things?** Her locks run out while you're away, and the rest stays on. She now knows those things are hers, for a week, and asks if you want to go back on display or be let out.
+- **Cuffs keep coming off? The Handler tries another kind.** Some games refuse one kind of cuffs and are fine with the rest.
+- **Items you've blocked in your own game are skipped.**
+- **If your game refuses the Handler's locks,** dropping out for a moment no longer ends your stay.
+
 ## 1 January 2027 (v1.73.5)
 
 - **Parked by someone and dropped out of the room?** When you're back, the Handler asks if you want to go on with that: the same owner, the same terms, and the time that was left.
