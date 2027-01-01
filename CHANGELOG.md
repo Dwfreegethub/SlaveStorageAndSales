@@ -2,6 +2,13 @@
 
 Newest first.
 
+## 1 January 2027 (v1.70.0)
+
+- **Clothes from the Echo add-on come off too.** They used to jump straight back on, because Echo only lets other Echo users take them off. Now the bot tells Echo it's one of them, so you'll see Echo's icon on it. At the end they go back on.
+- The Handler also takes off what's in Echo's extra slots, and corsets, garters and single socks.
+- **Max clothing "underwear":** a corset no longer counts as underwear, so it comes off.
+- If something really won't come off, she tells you what.
+
 ## 1 January 2027 (v1.69.0)
 
 - **Taking someone out? You get a beep if they come back without you.** That only worked for the first 15 minutes of a walk, and not for loans. Now it works for both, however long you were out.
