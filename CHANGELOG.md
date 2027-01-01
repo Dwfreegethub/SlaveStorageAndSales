@@ -2,6 +2,13 @@
 
 Newest first.
 
+## 1 January 2027 (v1.73.10)
+
+- **Dropped out and back? Your gear is left alone.** Only what's missing goes on again. She used to put everything on again each time, and some games got thrown out by the club for it, over and over.
+- **Is your game struggling?** When it keeps sending updates, she keeps her hands off until it has been quiet for 2 seconds. After that, and after you dropped out, she puts things on more slowly for 10 minutes.
+- **A minute to catch your breath.** The Handler starts nothing by herself with someone who has just dropped out and come back.
+- **The room no longer hears it** each time someone with a commitment dropped out and is back within 10 minutes.
+
 ## 1 January 2027 (v1.73.9)
 
 - **Items go by the names you know from the game.** The Handler used to say "Corset5" for a Floral Corset. When you pick an item by typing its name, the game's name works too.
