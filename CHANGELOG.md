@@ -2,6 +2,14 @@
 
 Newest first.
 
+## 31 December 2026 (v1.65.0)
+
+- **Everyone gets their turn.** The Handler still picks at random, but whoever she left alone for a while is likelier to be next.
+- **A gold sign** if you commit for the full 7 days. A visitor's idea, thank you!
+- **Vibrating toys start on a tease** when you put them on with the bondage command, and the Handler plays with them like her own. Not if you said no toys.
+- **The bot's profile says how it works,** if you'd rather read it there.
+- The Handler doesn't ask you to pick anymore when there's only one thing to pick.
+
 ## 31 December 2026 (v1.64.0)
 
 - **We can answer you:** if you left feedback, you may get a reply the next time you come in. Whisper back and it reaches us.
