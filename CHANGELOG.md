@@ -2,6 +2,10 @@
 
 Newest first.
 
+## 1 January 2027 (v1.71.0)
+
+- **Max clothing "underwear" or "naked": a bondage corset of your own comes off too,** if it isn't locked. It goes back on at the end of your stay, but not after a safeword or a commitment. Harnesses and other bondage stay.
+
 ## 1 January 2027 (v1.70.1)
 
 - **Committed, and back from a walk?** The room now says so, instead of acting as if you had wandered off.
