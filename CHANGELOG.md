@@ -2,6 +2,10 @@
 
 Newest first.
 
+## 1 January 2027 (v1.70.1)
+
+- **Committed, and back from a walk?** The room now says so, instead of acting as if you had wandered off.
+
 ## 1 January 2027 (v1.70.0)
 
 - **Clothes from the Echo add-on come off too.** They used to jump straight back on, because Echo only lets other Echo users take them off. Now the bot tells Echo it's one of them, so you'll see Echo's icon on it. At the end they go back on.
