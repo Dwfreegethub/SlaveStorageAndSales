@@ -2,6 +2,12 @@
 
 Newest first.
 
+## 1 January 2027 (v1.73.0)
+
+- **Locks blocked in your game? The Handler uses another one.** First the timer lock, then one without a timer, then the Exclusive Padlock, which anyone but you can open. She tells you once how to allow the usual ones, and switches as soon as you have.
+- **The Handler looks around for nothing much less often.** When she doesn't pick anyone, she mostly keeps quiet about it. A false alarm still happens now and then, and she picks someone as often as before.
+- **Two more slips are understood:** "Handle, tell me about Ivy" and "Handler, tell me aboutIvy".
+
 ## 1 January 2027 (v1.72.2)
 
 - **Pet voices are understood.** If an add-on puts ", purr." or ", arf." behind everything you say, "yes, purr." now counts as a yes. The same for numbers, limits and everything else you tell the Handler.
