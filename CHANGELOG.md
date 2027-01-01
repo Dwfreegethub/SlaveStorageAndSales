@@ -2,6 +2,12 @@
 
 Newest first.
 
+## 31 December 2026 (v1.66.0)
+
+- **See who's for sale, any way you like to ask:** `Handler, who is for sale?`, `Handler, tell me about your merchandise`, `Handler, what do you have today?` or `/bot browse`. For sale comes first, then who's only on display. Whisper a number to hear more about someone.
+- **Your cuffs go on once.** Sometimes you got them twice in a row, with your arms another way the second time.
+- **Does your game keep taking the cuffs off?** The bot tells you once and leaves them off for 10 minutes, instead of trying every second.
+
 ## 31 December 2026 (v1.65.0)
 
 - **Everyone gets their turn.** The Handler still picks at random, but whoever she left alone for a while is likelier to be next.
