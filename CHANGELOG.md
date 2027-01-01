@@ -2,6 +2,13 @@
 
 Newest first.
 
+## 1 January 2027 (v1.73.5)
+
+- **Parked by someone and dropped out of the room?** When you're back, the Handler asks if you want to go on with that: the same owner, the same terms, and the time that was left.
+- **Names in fancy letters can be typed the normal way.** "Handler, I want to buy ivy" also finds 𝕀𝕧𝕪.
+- **A small typo in a name?** The Handler asks if you mean the person who's nearly called that.
+- **"Handler, tie me up" gets you something new every time,** as long as anything fits within your limits and the themes you allow. Only after that does she make something tighter.
+
 ## 1 January 2027 (v1.73.2)
 
 - **Dominant visitors hear about everyone who's for sale,** not just one. Two or three are all named. With more, the Handler says how many there are to choose from.
