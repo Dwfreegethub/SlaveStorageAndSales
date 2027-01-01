@@ -2,6 +2,13 @@
 
 Newest first.
 
+## 31 December 2026 (v1.67.0)
+
+- **New: `Handler, show off Ivy`.** The Handler calls Ivy forward, gives a few orders (kneel, wiggle, say something embarrassing out loud, show off those cuffs) and tells everyone why you want to take them home. Then she asks if you like what you saw.
+- **Want to be looked at yourself?** `Handler, show me off`.
+- **Not kneeling when she says so?** If you said yes to the Handler, she puts you on your knees herself. Anything else you don't do, she only teases you for.
+- Now and then it's her own idea. Had enough? Whisper `stop`.
+
 ## 31 December 2026 (v1.66.0)
 
 - **See who's for sale, any way you like to ask:** `Handler, who is for sale?`, `Handler, tell me about your merchandise`, `Handler, what do you have today?` or `/bot browse`. For sale comes first, then who's only on display. Whisper a number to hear more about someone.
