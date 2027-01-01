@@ -2,6 +2,12 @@
 
 Newest first.
 
+## 31 December 2026 (v1.68.0)
+
+- **New: walk ratings.** After a walk the Handler asks the walker for a number from 1 to 5. From three ratings on, everyone can see it: "On walks: 4.5 out of 5 (6 ratings)".
+- **No rating? That never counts against you.** With too few ratings she just doesn't mention it.
+- One rating per walker, and the newest counts. Left before answering? She asks once more next time.
+
 ## 31 December 2026 (v1.67.0)
 
 - **New: `Handler, show off Ivy`.** The Handler calls Ivy forward, gives a few orders (kneel, wiggle, say something embarrassing out loud, show off those cuffs) and tells everyone why you want to take them home. Then she asks if you like what you saw.
