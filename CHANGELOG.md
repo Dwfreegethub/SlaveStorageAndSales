@@ -2,6 +2,13 @@
 
 Newest first.
 
+## 1 January 2027 (v1.72.0)
+
+- **New: `Handler, pamper me`, or `Handler, pamper Ivy`.** The Handler brushes their hair, rubs their shoulders or gives them some water. Nothing comes off and no time changes. Once every 30 minutes for each slave.
+- **The Handler has a kind side.** Now and then she's only nice to someone. And after a "moment of mercy" she looks after the spot she just freed.
+- **New: aftercare.** When your time is up, the Handler asks in a whisper if you want to stay with her for a minute. Say yes, and she takes care of you. No answer is fine too. Free already? `Handler, I need aftercare` works any time.
+- **Kinder words after a safeword,** and she asks nothing of you.
+
 ## 1 January 2027 (v1.71.1)
 
 - **The Handler lets a visitor finish first.** While you're talking to her, about buying someone for example, she doesn't wander off to play with the merchandise. She waits until you're done, or until you've said nothing to her for 2 minutes.
