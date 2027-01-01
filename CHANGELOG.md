@@ -2,6 +2,11 @@
 
 Newest first.
 
+## 1 January 2027 (v1.71.1)
+
+- **The Handler lets a visitor finish first.** While you're talking to her, about buying someone for example, she doesn't wander off to play with the merchandise. She waits until you're done, or until you've said nothing to her for 2 minutes.
+- If the bot restarts just as she begins undressing someone, she no longer skips that piece of clothing afterwards.
+
 ## 1 January 2027 (v1.71.0)
 
 - **Max clothing "underwear" or "naked": a bondage corset of your own comes off too,** if it isn't locked. It goes back on at the end of your stay, but not after a safeword or a commitment. Harnesses and other bondage stay.
