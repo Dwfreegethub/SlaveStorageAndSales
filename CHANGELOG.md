@@ -2,6 +2,10 @@
 
 Newest first.
 
+## 1 January 2027 (v1.73.1)
+
+- **The Handler says hello out loud more often.** She only starts whispering her greetings with 10 or more people in the room. That was 6.
+
 ## 1 January 2027 (v1.73.0)
 
 - **Locks blocked in your game? The Handler uses another one.** First the timer lock, then one without a timer, then the Exclusive Padlock, which anyone but you can open. She tells you once how to allow the usual ones, and switches as soon as you have.
