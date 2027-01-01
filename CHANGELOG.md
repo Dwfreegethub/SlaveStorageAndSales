@@ -2,6 +2,12 @@
 
 Newest first.
 
+## 1 January 2027 (v1.73.9)
+
+- **Items go by the names you know from the game.** The Handler used to say "Corset5" for a Floral Corset. When you pick an item by typing its name, the game's name works too.
+- **Say your idea in one go.** "Handler, I have an idea, let the cage roll" is saved right away. She used to ask for it again.
+- **Changed your mind after "I have an idea"?** If you say you want to be sold next, she gets on with that.
+
 ## 1 January 2027 (v1.73.7)
 
 - **Back in the room, still in the Handler's things?** Her locks run out while you're away, and the rest stays on. She now knows those things are hers, for a week, and asks if you want to go back on display or be let out.
