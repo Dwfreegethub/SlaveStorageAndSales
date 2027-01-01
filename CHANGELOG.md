@@ -2,6 +2,12 @@
 
 Newest first.
 
+## 31 December 2026 (v1.64.0)
+
+- **We can answer you:** if you left feedback, you may get a reply the next time you come in. Whisper back and it reaches us.
+- **Feedback in two steps:** type `/bot feedback`, then whisper what you want to say.
+- **A new answer for ideas we like but can't promise:** "Maybe later".
+
 ## 31 December 2026 (v1.63.0)
 
 - **Pick your theme:** `Handler, put me in latex`, or in the stocks, or make me a pony. You choose if you want it all at once or piece by piece. `Handler, what themes are there?` lists them.
