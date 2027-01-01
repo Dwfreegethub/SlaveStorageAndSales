@@ -2,6 +2,10 @@
 
 Newest first.
 
+## 1 January 2027 (v1.73.2)
+
+- **Dominant visitors hear about everyone who's for sale,** not just one. Two or three are all named. With more, the Handler says how many there are to choose from.
+
 ## 1 January 2027 (v1.73.1)
 
 - **The Handler says hello out loud more often.** She only starts whispering her greetings with 10 or more people in the room. That was 6.
