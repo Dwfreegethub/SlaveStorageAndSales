@@ -2,6 +2,12 @@
 
 Newest first.
 
+## 1 January 2027 (v1.72.2)
+
+- **Pet voices are understood.** If an add-on puts ", purr." or ", arf." behind everything you say, "yes, purr." now counts as a yes. The same for numbers, limits and everything else you tell the Handler.
+- **The Handler understands more.** "I want more", "torture me", "wrap me up", "I want to know more about playing", "tell me about me", and typos like "I want to be solnd".
+- **`!handler browse` and `!bot browse` work too,** for everyone who mixes up the ways to say it.
+
 ## 1 January 2027 (v1.72.0)
 
 - **New: `Handler, pamper me`, or `Handler, pamper Ivy`.** The Handler brushes their hair, rubs their shoulders or gives them some water. Nothing comes off and no time changes. Once every 30 minutes for each slave.
