@@ -2,6 +2,10 @@
 
 Newest first.
 
+## 1 January 2027 (v1.74.1)
+
+- **The Handler gets back in when it's busy.** With many people in the room, the club threw her out again the moment she came in, over and over, because she did too much at once. Now she walks to her place step by step.
+
 ## 1 January 2027 (v1.74.0)
 
 - **Ask for a theme almost any way you like.** `Handler, latex me`, `me in rubber`, `I want shibari`, `how about prison?`, `mummify me`: she knows what you mean now. One wrong letter is fine too.
