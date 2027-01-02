@@ -2,6 +2,16 @@
 
 Newest first.
 
+## 2 January 2027 (v1.75.0)
+
+- **`Handler, I want cuffs` gets you cuffs.** It used to be anything, like rope.
+- **`Can I get some clothes?`** Mostly a teasing no, but now and then one piece comes back. She used to take something off instead!
+- **`Punish me`** gets you a light punishment within your limits: a gag for 20 minutes, or something gets tighter. `Will I get punished?` only gets you an answer.
+- **Giving orders while you're on display?** `Handler, gag Pia` gets a no, and now and then it happens to you instead.
+- **`Remove underwear`, or any other piece:** she takes off that piece, unless you made undressing off limits.
+- **Your clothing setting in words:** `Handler, change my clothing to underwear`.
+- **Is Bondage Club having a bad day?** When people keep dropping out and coming back, you have an hour to come back instead of 15 minutes. She tells the room once.
+
 ## 1 January 2027 (v1.74.1)
 
 - **The Handler gets back in when it's busy.** With many people in the room, the club threw her out again the moment she came in, over and over, because she did too much at once. Now she walks to her place step by step.
