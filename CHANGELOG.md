@@ -2,6 +2,12 @@
 
 Newest first.
 
+## 2 January 2027 (v1.75.1)
+
+- **Item permissions closed? You don't have to start over.** The Handler tells you what to change, and the moment you change it she puts your things on. If she doesn't notice: `Handler, try again`.
+- **After Bondage Club's own safeword:** it closes your item permissions, so `I'm ready to go on` looked as if it worked while nothing went on. Now your commitment stays paused until she can reach you again. She may tease you about it.
+- **`May I stay longer?`** when you're not on display gets a real answer.
+
 ## 2 January 2027 (v1.75.0)
 
 - **`Handler, I want cuffs` gets you cuffs.** It used to be anything, like rope.
