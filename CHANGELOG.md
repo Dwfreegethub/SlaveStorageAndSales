@@ -2,6 +2,13 @@
 
 Newest first.
 
+## 1 January 2027 (v1.74.0)
+
+- **Ask for a theme almost any way you like.** `Handler, latex me`, `me in rubber`, `I want shibari`, `how about prison?`, `mummify me`: she knows what you mean now. One wrong letter is fine too.
+- **Your own name works.** `Handler, put Ivy in latex` when you are Ivy yourself: she used to look for someone else called Ivy. It works for other things as well, like `Handler, gag Ivy`.
+- **Not sure what you meant?** If there's a theme in it somewhere, she asks if you want that theme, and you answer yes or no.
+- **For someone else:** a small slip in the name gets a question instead of nothing, and she says so if that person isn't on display.
+
 ## 1 January 2027 (v1.73.10)
 
 - **Dropped out and back? Your gear is left alone.** Only what's missing goes on again. She used to put everything on again each time, and some games got thrown out by the club for it, over and over.
